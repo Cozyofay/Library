@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Author</th>
+                    <th>Pages</th>
+                    <th>Read?</th>
+                    <th>Book ID</th>
+                    <th>Delete</th>
+                    <th>Update</th>
+                </tr>
+            </thead>
+            <tbody id="library-body"></tbody>
+        </table>
+        <button id="addBook">Add Book</button>
+        <form id="bookForm" class="hidden">
+            <label for="title">Title</label>
+            <input type="text" id="title" name="title" required><br>
+            <label for="author">Author</label>
+            <input type="text" id="author" name="author" required><br>
+            <label for="num_of_pages">Number of Pages</label>
+            <input type="number" id="num_of_pages" name="num_of_pages" required><br>
+            <label for="readBook">Read?</label>
+            <input type="checkbox" id="readBook" name="readBook" required><br>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
