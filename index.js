@@ -1,14 +1,14 @@
 let myLibrary = [];
 
-function Book(title, author, num_of_pages, readBook, id){
-    if (!new.target){
-        throw Error("You must use the new keyword");
-    }
+class Book{
+    constructor(title, author, num_of_pages, readBook, id){
+
     this.title = title;
     this.author = author;
     this.num_of_pages = num_of_pages;
     this.readBook = readBook;
     this.id = id;
+    }
 }
 function addBookToLibrary(title, author, num_of_pages, readBook) {
     const book = new Book(title, author, num_of_pages, readBook, crypto.randomUUID());
